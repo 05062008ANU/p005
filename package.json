@@ -1,9 +1,9 @@
 {
-  "name": "project005",
+  "name": "p005",
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://05062008ANU.github.io/project005",
+  "homepage": "https://05062008ANU.github.io/p005",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
